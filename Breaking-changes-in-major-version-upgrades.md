@@ -4,7 +4,7 @@
 - Encapsulated optional parameters in an options structs `RetryOptions` and `AsyncRetryOptions`, to make reuse simple by callers and the growing number of parameters easier to deal with for everyone.
 - The default number of attempts if you specify neither `MaxAttempts` nor `MaxOverallDuration` is now infinity instead of 2.
 - Attempt numbers are now `long` instead of `int`.
-- Moved `Retrier` and other related types into the `ThrottleDebounce.Retry` sub-namespace and made helper types (like `Delays` and `RetryOptions`) not nested types, to make code completion on the `Retrier` class cleaner.
+- Moved `Retrier` into the `ThrottleDebounce.Retry` sub-namespace, to make code completion on the `Retrier` class cleaner.
 
 ## 2
 ### Throttler and Debouncer
